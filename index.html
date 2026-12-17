@@ -198,5 +198,18 @@ $("#installBtn").onclick=async()=>{if(installPrompt){installPrompt.prompt();awai
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 renderCards();
 </script>
+ <div style="
+position:relative;
+z-index:999999;
+background:#d9b86c;
+color:#101d2b;
+padding:25px;
+margin:20px;
+border-radius:15px;
+text-align:center;
+font-size:22px;
+font-weight:bold;">
+ILMTEGAASH TEST: IT WORKS!
+ </div> 
 </body>
 </html>
