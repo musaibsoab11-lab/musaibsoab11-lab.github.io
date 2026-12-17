@@ -1,0 +1,23 @@
+{
+  "name": "ILMTEGAASH",
+  "short_name": "ILMTEGAASH",
+  "description": "Where Knowledge Finds Light.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101d2b",
+  "theme_color": "#101d2b",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
