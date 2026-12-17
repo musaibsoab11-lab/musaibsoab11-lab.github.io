@@ -1,24 +1,12 @@
-ILMTEGAASH — FINAL STATIC WEBSITE
-=================================
+ILMTEGAASH upgrade
+Files:
+- index.html: complete website
+- manifest.webmanifest: app identity and install metadata
+- sw.js: offline cache/service worker
+- icon-192.png and icon-512.png: app icons
 
-Files
------
-index.html   Complete website. CSS, JavaScript, articles and navigation are included in this one file.
+Upload all five files to the ROOT of the existing GitHub Pages repository, replacing the old index.html and adding the four supporting files. Do not upload the folder itself. Keep the filenames exactly as shown.
 
-Publish with GitHub Pages
--------------------------
-1. Open your repository: https://github.com/musaibsoab11-lab/musaibsoab11-lab.github.io
-2. Upload index.html to the ROOT of the repository (not inside another folder).
-3. If GitHub asks, replace the old index.html.
-4. Commit the change.
-5. Wait a few minutes, then open https://musaibsoab11-lab.github.io
+After GitHub Pages deploys, open the website in Chrome. Use the Install icon in the header or Chrome menu > Install app / Add to Home screen. Offline access starts after the first successful visit and cache installation.
 
-Important
----------
-- Keep the filename exactly: index.html
-- The website is a real working static site, not a screenshot or prototype.
-- Navigation, subject collections, article pages and search run in the browser.
-- It does not currently include accounts, comments, a server, or a live content-management system.
-- To add or edit articles later, the article data is in the JavaScript section near the bottom of index.html.
-- Google Fonts are optional; if unavailable, the site uses system fallback fonts.
-- Existing GitHub Pages address is retained. A different custom address requires owning a domain and configuring DNS/GitHub Pages.
+This is an initial expanded edition with 11 original explainers, interactive search, subject filters, diagrams, timeline, quiz, dark mode and source links. It is not yet a comprehensive encyclopedia. Verify and expand articles before relying on them for academic or high-stakes work.
